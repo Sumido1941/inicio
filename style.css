@@ -17,7 +17,52 @@
     border-radius: 5px;
     cursor: pointer;
     
-}.button a {
+}
+.button a {
     color: rgb(0, 0, 0);
     text-decoration: none;
+}
+
+/* Estilos do tabuleiro */
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 120px);
+    grid-template-rows: repeat(3, 120px);
+    gap: 10px;
+    justify-content: center;
+    margin: 20px auto;
+}
+.cell {
+    width: 120px;
+    height: 120px;
+    font-size: 48px;
+    font-weight: bold;
+    border-radius: 8px;
+    border: 2px solid #333;
+    background: #ffffff;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.cell:disabled {
+    cursor: default;
+    background: #f2f2f2;
+    color: #666;
+}
+#status {
+    margin-top: 10px;
+    font-size: 18px;
+}
+.note {
+    margin-top: 10px;
+    color: #555;
+}
+#restart {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
 }
